@@ -33,19 +33,19 @@ Live from [status.robo.st](https://status.robo.st), refreshed hourly by [GitHup]
 <!-- githup:start -->
 <!-- This table is written by GitHup (https://github.com/StuxGroup/GitHup); edits here are overwritten. -->
 
-**All systems operational** · [Live status page](https://status.robo.st/)
+**Partial outage** · [Live status page](https://status.robo.st/)
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 96.66% | 98.81% | 1040 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 358 ms |
-| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 100.00% | 96.66% | 98.00% | 806 ms |
-| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 100.00% | 96.66% | 98.00% | 641 ms |
-| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 100.00% | 96.66% | 98.00% | 737 ms |
-| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 151 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 491 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 481 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 414 ms |
+| Web | [RoboStux Website](https://robo.st) | **Down** | 75.00% | 93.75% | 98.20% | 1031 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 368 ms |
+| Web | [RoboStux Website v3](https://v3.robo.st) | **Down** | 75.00% | 93.75% | 96.15% | 800 ms |
+| Web | [RoboStux Website v2](https://v2.robo.st) | **Down** | 75.00% | 93.75% | 96.15% | 589 ms |
+| Web | [RoboStux Website v1](https://v1.robo.st) | **Down** | 75.00% | 93.75% | 96.15% | 739 ms |
+| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 159 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 495 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 492 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 439 ms |
 <!-- githup:end -->
 
 ## Connect with Us!
