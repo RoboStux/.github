@@ -37,15 +37,15 @@ Live from [status.robo.st](https://status.robo.st), refreshed hourly by [GitHup]
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 90.00% | 93.49% | 96.55% | 1098 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 414 ms |
-| Web | [RoboStux Website v3](https://v3.robo.st) | Up | 90.00% | 93.49% | 95.28% | 742 ms |
-| Web | [RoboStux Website v2](https://v2.robo.st) | Up | 90.00% | 93.49% | 95.28% | 763 ms |
-| Web | [RoboStux Website v1](https://v1.robo.st) | Up | 90.00% | 93.49% | 95.28% | 740 ms |
-| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 88 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 477 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 466 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 414 ms |
+| Web | [RoboStux Website](https://robo.st) | Up | 90.00% | 93.89% | 96.60% | 1015 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 416 ms |
+| Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 82 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 499 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 485 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 435 ms |
+| Archived | [RoboStux Website v3](https://v3.robo.st) | Up | 90.00% | 93.89% | 95.44% | 729 ms |
+| Archived | [RoboStux Website v2](https://v2.robo.st) | Up | 90.00% | 93.89% | 95.44% | 769 ms |
+| Archived | [RoboStux Website v1](https://v1.robo.st) | Up | 90.00% | 93.89% | 95.44% | 718 ms |
 <!-- githup:end -->
 
 ## Connect with Us!
