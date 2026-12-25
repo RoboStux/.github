@@ -37,15 +37,15 @@ Live from [status.robo.st](https://status.robo.st), refreshed hourly by [GitHup]
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 91.76% | 94.46% | 1084 ms |
-| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 336 ms |
+| Web | [RoboStux Website](https://robo.st) | Up | 100.00% | 91.59% | 94.48% | 1125 ms |
+| Web | [RoboStux CDN](https://global.media.robo.st/logo.png) | Up | 100.00% | 100.00% | 100.00% | 377 ms |
 | Web | [RoboStux GitHub Pages](https://robostux.github.io) | Up | 100.00% | 100.00% | 100.00% | 93 ms |
-| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 523 ms |
-| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 513 ms |
-| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 511 ms |
-| Archived | [RoboStux Website v3](https://v3.robo.st) | Up | 100.00% | 91.76% | 93.77% | 751 ms |
-| Archived | [RoboStux Website v2](https://v2.robo.st) | Up | 100.00% | 91.76% | 93.77% | 573 ms |
-| Archived | [RoboStux Website v1](https://v1.robo.st) | Up | 100.00% | 91.76% | 93.77% | 706 ms |
+| Bot | [RoboStux Shard 1](https://shard1.robo.st/health/all) | Up | 100.00% | 100.00% | 100.00% | 526 ms |
+| Bot | [RoboStux for Discord](https://shard1.robo.st/health/discord) | Up | 100.00% | 100.00% | 100.00% | 516 ms |
+| Bot | [RoboStux for Fluxer](https://shard1.robo.st/health/fluxer) | Up | 100.00% | 100.00% | 100.00% | 514 ms |
+| Archived | [RoboStux Website v3](https://v3.robo.st) | Up | 100.00% | 91.59% | 93.84% | 720 ms |
+| Archived | [RoboStux Website v2](https://v2.robo.st) | Up | 100.00% | 91.59% | 93.84% | 587 ms |
+| Archived | [RoboStux Website v1](https://v1.robo.st) | Up | 100.00% | 91.59% | 93.84% | 709 ms |
 <!-- githup:end -->
 
 ## Connect with Us!
